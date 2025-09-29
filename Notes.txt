@@ -1,0 +1,5 @@
+Go to Edit Mode (Tab).
+Add a loop cut in the middle: Ctrl + R, move mouse to hover over cylinder, you’ll see a yellow loop around its waist.
+Left-click to confirm, then right-click to keep it centered.
+With that new horizontal edge loop selected (it’s a ring around the middle), press S → scale inward.
+This squeezes the waist of the cylinder, making it an hourglass.
